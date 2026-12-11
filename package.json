@@ -46,12 +46,12 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "eslint": "^10.14.0",
     "globals": "^17.14.0",
     "jest": "^30.5.2",
     "jest-environment-node": "^30.5.2",
     "jsdom": "^31.0.1",
-    "prettier": "^3.3.3"
+    "prettier": "^3.10.2"
   }
 }
