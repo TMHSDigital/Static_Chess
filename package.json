@@ -47,8 +47,8 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "1.65.1",
-    "eslint": "^10.14.0",
-    "globals": "^17.14.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "jest-environment-node": "^30.5.2",
     "jsdom": "^31.0.1",
